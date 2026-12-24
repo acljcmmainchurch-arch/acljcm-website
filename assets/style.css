@@ -145,13 +145,22 @@ select {
     color: var(--navy);
 }
 
+
 .hero {
-    background: linear-gradient(110deg, rgba(10, 20, 75, .91), rgba(13, 35, 91, .73)), url('https://drive.google.com/file/d/1kYX0QMlNkzET0Jj-yL8lVz-_XyrHXhk9/view?usp=sharing') center/cover;
+    background:
+        linear-gradient(
+            110deg,
+            rgba(10, 20, 75, .82),
+            rgba(13, 35, 91, .60)
+        ),
+        url('./hero-church.jpg') center 45% / cover no-repeat;
+
     color: #fff;
     padding: 105px 0 100px;
     position: relative;
     overflow: hidden;
 }
+
 
 .hero:after {
     content: "";
